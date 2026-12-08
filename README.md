@@ -20,6 +20,32 @@ STEP-5: Read the characters row wise or column wise in the former order to get t
 
 # PROGRAM
 
+```
+#include <stdio.h>
+#include <string.h>
+int main() {
+ char text[100], rail[2][100];
+ int i, j = 0, k = 0;
+ printf("Enter plain text: ");
+ scanf("%s", text);
+ for (i = 0; i < strlen(text); i++) {
+ rail[j][k++] = text[i];
+ j = 1 -j;
+ }
+ printf("Cipher text: ");
+ for (i = 0; i < 2; i++)
+ for (j = 0; j < k; j++)
+ if (rail[i][j] != '\0')
+ printf("%c", rail[i][j]);
+ return 0;
+}
+```
+
 # OUTPUT
 
+<img width="547" height="370" alt="Screenshot 2026-12-08 101210" src="https://github.com/user-attachments/assets/0902c829-8fa2-4688-bc06-684e48178837" />
+
+
 # RESULT
+
+The program is executed successfully
